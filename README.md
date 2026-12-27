@@ -1,0 +1,1 @@
+Sita repozitorija naudoju obijekinio programavimo laboratoriniams darbams
